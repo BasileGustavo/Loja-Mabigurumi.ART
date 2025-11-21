@@ -1,0 +1,50 @@
+# Mabigurumi.ART
+
+## Descrição
+
+Mabigurumi.ART é um projeto de página web desenvolvido para exibir e permitir a busca por produtos do tipo *amigurumi*. A aplicação foi criada utilizando as tecnologias web fundamentais: HTML para a estrutura, CSS para a estilização e JavaScript (implícito, para a funcionalidade de busca e carregamento de dados) para a interatividade. 
+
+## Funcionalidades
+
+*   **Exibição de Produtos:** A página está estruturada para carregar e exibir uma lista de produtos, cada um com seu nome, preço e descrição, conforme definido no arquivo `data.json`.
+*   **Barra de Busca:** Possui um campo de entrada de texto e um botão de busca no cabeçalho, permitindo que os usuários pesquisem por produtos específicos. A lógica de busca é esperada no arquivo `script.js`.
+*   **Design Responsivo:** O layout da página é adaptado para diferentes tamanhos de tela, garantindo uma boa experiência de usuário tanto em dispositivos desktop quanto em dispositivos móveis, graças às media queries definidas no `style.css`.
+*   **Links Sociais:** O rodapé inclui um link para o perfil do Instagram, facilitando o acesso às redes sociais do projeto.
+
+## Estrutura do Projeto
+
+O projeto está organizado com os seguintes arquivos principais:
+
+*   `index.html`: O arquivo principal que define a estrutura da página web, incluindo o cabeçalho com a barra de busca, a área para exibição dos produtos e o rodapé.
+*   `style.css`: Contém todas as regras de estilo CSS que controlam a aparência visual da página, cores, fontes, layout e responsividade.
+*   `data.json`: Um arquivo JSON que serve como uma "base de dados" local para os produtos, contendo informações como `nome`, `preço` e `descrição` de cada amigurumi.
+*   `script.js` (não fornecido, mas referenciado no `index.html`): Este arquivo é esperado para conter a lógica JavaScript responsável por carregar os dados do `data.json`, renderizar os produtos na página e implementar a funcionalidade de busca.
+
+## Como Usar
+
+Para visualizar e interagir com o projeto localmente:
+
+1.  **Clone o repositório:** Baixe os arquivos do projeto para o seu computador.
+2.  **Abra o `index.html`:** Navegue até a pasta do projeto e abra o arquivo `index.html` em qualquer navegador web moderno (Chrome, Firefox, Edge, Safari, etc.).
+3.  **Explore os produtos:** Os produtos (uma vez que o `script.js` esteja implementado para carregá-los) serão exibidos na área principal.
+4.  **Utilize a busca:** Digite o nome de um produto no campo de busca e clique no botão "Buscar" para filtrar os resultados.
+
+## Tecnologias Utilizadas
+
+*   **HTML5:** Para a estruturação semântica do conteúdo da página.
+*   **CSS3:** Para a estilização e o design responsivo da interface do usuário.
+*   **JavaScript:** Para a interatividade da página, como o carregamento de dados e a funcionalidade de busca.
+
+## Próximos Passos e Melhorias Sugeridas
+
+*   **Implementar `script.js`:** Desenvolver a lógica JavaScript para:
+    *   Carregar os dados do `data.json`.
+    *   Criar dinamicamente os "cards" de produtos no `card-container`.
+*   **Adicionar Imagens aos Produtos:** Incluir um campo para URLs de imagens no `data.json` e exibi-las nos cards dos produtos para um apelo visual maior.
+*   **Melhorar a Exibição dos Produtos:** Adicionar mais detalhes aos cards, como botões de "Ver Detalhes" ou "Adicionar ao Carrinho" (se aplicável a futuras funcionalidades).
+*   **Otimização de Performance:** Considerar técnicas de otimização para carregamento mais rápido da página e dos recursos.
+*   **Acessibilidade:** Garantir que a página seja acessível para todos os usuários, seguindo as diretrizes de acessibilidade web.
+
+## Autor
+
+[Gustavo da Silva Basile]
